@@ -5,7 +5,7 @@ for i in range(5):
     print('而且必须把大小写认清！！！！！要不然影响运行效果或报错！！！！！实在不行,就在变量末尾加.lower()例子:p = p.lower')
 print('打双引号的就是这个代码中文名,仅限介绍')
 p = input('请输入代码...')
-code = ['print','input','int','if','elif','else','for','while','import','len','del']
+code = ['print','input','int','if','elif','else','for','while','import','len','del','exit']
 Symbol = ['"',"'",'.',',','==','=','{}','[]','()',':','#','>=','<=','!=']
 #print介绍
 if p == code[0]:
@@ -159,8 +159,8 @@ elif p == Symbol[13]:  # '!='
     print('是"不等于"符号，用来判断左边和右边是不是不一样，不一样时成立。')
     #例子
     print('print(3 != 5)  # 输出 True')
-elif p == code[12]:  # 'exit'
-    print(code[12],)
+elif p == code[11]:  # 'exit'
+    print(code[11],)
     print('是一个用来"退出/结束整个程序"的代码。后面一般要加括号 exit()，运行到它就会直接停下整个脚本，和只跳出循环的 break 不一样哦！')
     #例子
     print('ans = input("输入 exit 退出：")')
@@ -168,3 +168,4 @@ elif p == code[12]:  # 'exit'
     print('    exit()')
 else:
     print('暂时没有收入这个代码喔')
+#你看到了这里?

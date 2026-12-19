@@ -1,6 +1,6 @@
 #这是一段Python基础代码和符号的介绍,只有C1和C2的内容,花费我了10days(可能会遗落一些,因为我是小学生,没什么时间)
 #Python最全的教程
-print('已更新到v11.0-beta!网址:https://github.com/3e356/-Python 点击前往下载最新版')
+print('已更新到v11.0!网址:https://github.com/3e356/-Python 点击前往下载最新版')
 for i in range(5):
     print('符号必须是英文的！！！！！')
     print('而且必须把大小写认清！！！！！要不然影响运行效果或报错！！！！！实在不行,就在变量末尾加.lower()例子:p = p.lower()')
@@ -17,7 +17,7 @@ if p == code[0]:
     print('print(b)')
 elif p == code[1]:
     print(code[1],)
-    print('是可以直接变成一个类似自由打字的"输入"框。可以跟if,elif和else配合检测输入框的内容,回车就能打印:;int还可以转化类型.')
+    print('是可以直接变成一个类似自由打字的"输入"框。可以跟if,elif和else配合检测输入框的内容,回车就能打印;int还可以转化类型.')
     #例子
     print('w = input("请输入内容:")')
     print('if w == "内容":')

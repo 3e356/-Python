@@ -1,8 +1,9 @@
 #这是一段Python基础代码和符号的介绍,只有C1和C2的内容,花费我了10days(可能会遗落一些,因为我是小学生,没什么时间)
 #Python最全的教程
+print('已更新到v11.0-beta!网址:https://github.com/3e356/-Python 点击前往下载最新版')
 for i in range(5):
     print('符号必须是英文的！！！！！')
-    print('而且必须把大小写认清！！！！！要不然影响运行效果或报错！！！！！实在不行,就在变量末尾加.lower()例子:p = p.lower')
+    print('而且必须把大小写认清！！！！！要不然影响运行效果或报错！！！！！实在不行,就在变量末尾加.lower()例子:p = p.lower()')
 print('打双引号的就是这个代码中文名,仅限介绍')
 p = input('请输入代码...')
 code = ['print','input','int','if','elif','else','for','while','import','len','def','break','exit','continue','return','pass']#这里我时间不足,不填了
@@ -293,8 +294,7 @@ elif p == 'count':
     print('count',)
     print('是用来"数一数出现几次"的方法，能统计某个元素在列表里或某个字在字符串里出现了多少次。')
     #例子
-    print('print("banana".count(("a"))  # 输出 3')
+    print('print("banana".count("a")  # 输出 3')
 else:
     print('暂时没有收入这个代码喔')
 #你看到了这里?
-#300行!!!

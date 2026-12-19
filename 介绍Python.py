@@ -14,7 +14,7 @@ if p == code[0]:
     #例子
     print('b = "测试"')
     print('print(b)')
-elif p == code[1]:
+    elif p == code[1]
     print(code[1],)
     print('是可以直接变成一个类似自由打字的"输入"框。可以跟if,elif和else配合检测输入框的内容,回车就能打印:;int还可以转化类型.')
     #例子
@@ -159,5 +159,12 @@ elif p == Symbol[13]:  # '!='
     print('是"不等于"符号，用来判断左边和右边是不是不一样，不一样时成立。')
     #例子
     print('print(3 != 5)  # 输出 True')
+elif p == code[12]:  # 'exit'
+    print(code[12],)
+    print('是一个用来"退出/结束整个程序"的代码。后面一般要加括号 exit()，运行到它就会直接停下整个脚本，和只跳出循环的 break 不一样哦！')
+    #例子
+    print('ans = input("输入 exit 退出：")')
+    print('if ans == "exit":')
+    print('    exit()')
 else:
     print('暂时没有收入这个代码喔')
